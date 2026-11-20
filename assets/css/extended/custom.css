@@ -797,30 +797,12 @@ mark {
 }
 
 .post-content .about-intro {
-    display: flex;
-    align-items: center;
-    gap: 1.5rem;
     margin: 0.5rem 0 2rem;
-    padding: 1.4rem;
+    padding: 1.3rem 1.5rem;
     background: var(--entry);
     border: 1px solid var(--border);
     border-inline-start: 3px solid var(--accent);
     border-radius: var(--radius);
-}
-
-.post-content .about-photo {
-    flex: none;
-    width: 120px;
-    height: 120px;
-    margin: 0;
-    border-radius: 50%;
-    object-fit: cover;
-}
-
-/* Black and white in light mode to match the home avatar; colour in dark
-   mode, where the warm background stands out better against navy. */
-:root:not([data-theme="dark"]) .post-content .about-photo {
-    filter: grayscale(1);
 }
 
 .post-content .about-card p {
@@ -856,19 +838,6 @@ mark {
     border-radius: 999px;
     box-shadow: none;
     text-decoration: none;
-}
-
-@media (max-width: 560px) {
-    .post-content .about-intro {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 1rem;
-    }
-
-    .post-content .about-photo {
-        width: 96px;
-        height: 96px;
-    }
 }
 
 /* --- Motion preferences -------------------------------------------------- */

@@ -10,7 +10,6 @@ cover:
 ---
 
 <div class="about-intro">
-  <img class="about-photo no-zoom" src="/images/about-photo.jpg" alt="Prithvi Poreddy" width="160" height="160">
   <div class="about-card">
     <p class="about-name">Prithvi Poreddy</p>
     <p class="about-role">Director, Identity and Access Management<br>Triumph Financial</p>
