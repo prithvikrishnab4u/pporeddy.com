@@ -32,6 +32,7 @@ Before Triumph, I spent five years leading workforce identity at **Meta**, which
 
 - **Identiverse 2026, Las Vegas:** [Identity Security Moves at the Speed of App Onboarding](https://identiverse.com/idv26/session/?idvid=3931766). Why app onboarding is IAM's slowest lane ([read the post](/posts/identity-security-app-onboarding/)).
 - **InfoSec World 2026, Orlando (October):** [The Authorization Gap: When Every API Call is Valid but the Outcome Isn't](https://www.infosecworldusa.com/isw26/financial-services/). Authorizing what AI agents do, not just what they can reach.
+- **Identity at the Center podcast (November 2026):** [The Authorization Gap with Prithvi Poreddy](https://idacpodcast.com). Why daily limits, tighter RBAC, and smaller scopes don't close the authorization gap, and four steps identity teams can take now.
 
 ## Elsewhere
 
