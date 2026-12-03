@@ -38,7 +38,7 @@ Before Triumph, I spent five years leading workforce identity at **Meta**, which
 
 - **IDPro Body of Knowledge:** [Non-Human Identity Management: Designing and Governing Machine Actors](https://bok.idpro.org/article/id/133/) (December 2025)
 - **IDPro newsletter:** [Machine Identity at Scale: Why Traditional IAM Can't Keep Up](https://idpro.org/machine-identity-at-scale-why-traditional-iam-cant-keep-up/) (January 2026)
-- **Cloud Security Alliance:** contributor to the working groups on MCP security and identity
+- **Cloud Security Alliance:** Lead author, [Defining Non-Human Identity](https://cloudsecurityalliance.org/artifacts/defining-non-human-identity) (July 2026). Contributor to the working groups on MCP security and identity
 
 ## What I write about
 
