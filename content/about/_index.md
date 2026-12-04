@@ -30,15 +30,15 @@ Before Triumph, I spent five years leading workforce identity at **Meta**, which
 
 ## Speaking
 
-- **Identiverse 2026, Las Vegas:** [Identity Security Moves at the Speed of App Onboarding](https://identiverse.com/idv26/session/?idvid=3931766). Why app onboarding is IAM's slowest lane ([read the post](/posts/identity-security-app-onboarding/)).
-- **InfoSec World 2026, Orlando (October):** [The Authorization Gap: When Every API Call is Valid but the Outcome Isn't](https://www.infosecworldusa.com/isw26/financial-services/). Authorizing what AI agents do, not just what they can reach.
 - **Identity at the Center podcast (November 2026):** [The Authorization Gap with Prithvi Poreddy](https://idacpodcast.com). Why daily limits, tighter RBAC, and smaller scopes don't close the authorization gap, and four steps identity teams can take now.
+- **InfoSec World 2026, Orlando (October):** [The Authorization Gap: When Every API Call is Valid but the Outcome Isn't](https://www.infosecworldusa.com/isw26/financial-services/). Authorizing what AI agents do, not just what they can reach.
+- **Identiverse 2026, Las Vegas:** [Identity Security Moves at the Speed of App Onboarding](https://identiverse.com/idv26/session/?idvid=3931766). Why app onboarding is IAM's slowest lane ([read the post](/posts/identity-security-app-onboarding/)).
 
 ## Elsewhere
 
-- **IDPro Body of Knowledge:** [Non-Human Identity Management: Designing and Governing Machine Actors](https://bok.idpro.org/article/id/133/) (December 2025)
-- **IDPro newsletter:** [Machine Identity at Scale: Why Traditional IAM Can't Keep Up](https://idpro.org/machine-identity-at-scale-why-traditional-iam-cant-keep-up/) (January 2026)
 - **Cloud Security Alliance:** Lead author, [Defining Non-Human Identity](https://cloudsecurityalliance.org/artifacts/defining-non-human-identity) (July 2026). Contributor to the working groups on MCP security and identity
+- **IDPro newsletter:** [Machine Identity at Scale: Why Traditional IAM Can't Keep Up](https://idpro.org/machine-identity-at-scale-why-traditional-iam-cant-keep-up/) (January 2026)
+- **IDPro Body of Knowledge:** [Non-Human Identity Management: Designing and Governing Machine Actors](https://bok.idpro.org/article/id/133/) (December 2025)
 
 ## What I write about
 
