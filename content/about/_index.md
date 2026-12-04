@@ -20,14 +20,6 @@ cover:
 
 Hi, I'm **Prithvi**. I've worked in identity and access management for about 14 years, mostly building IAM programs, often from nothing. This blog is where I write down what I learn doing it.
 
-## What I do now
-
-I lead Identity and Access Management at **Triumph Financial**, where I'm building the IAM practice from the ground up.
-
-## Where I've been
-
-Before Triumph, I spent five years leading workforce identity at **Meta**, which taught me what access management looks like at a very large scale. Before that, I ran information security at **Lime**, built the IAM function at **Ancestry**, and started out in IAM consulting and governance at **Deloitte** and the **World Bank**.
-
 ## Speaking
 
 - **Identity at the Center podcast (November 2026):** [The Authorization Gap with Prithvi Poreddy](https://idacpodcast.com). Why daily limits, tighter RBAC, and smaller scopes don't close the authorization gap, and four steps identity teams can take now.
@@ -39,6 +31,14 @@ Before Triumph, I spent five years leading workforce identity at **Meta**, which
 - **Cloud Security Alliance:** Lead author, [Defining Non-Human Identity](https://cloudsecurityalliance.org/artifacts/defining-non-human-identity) (July 2026). Contributor to the working groups on MCP security and identity
 - **IDPro newsletter:** [Machine Identity at Scale: Why Traditional IAM Can't Keep Up](https://idpro.org/machine-identity-at-scale-why-traditional-iam-cant-keep-up/) (January 2026)
 - **IDPro Body of Knowledge:** [Non-Human Identity Management: Designing and Governing Machine Actors](https://bok.idpro.org/article/id/133/) (December 2025)
+
+## What I do now
+
+I lead Identity and Access Management at **Triumph Financial**, where I'm building the IAM practice from the ground up.
+
+## Where I've been
+
+Before Triumph, I spent five years leading workforce identity at **Meta**, which taught me what access management looks like at a very large scale. Before that, I ran information security at **Lime**, built the IAM function at **Ancestry**, and started out in IAM consulting and governance at **Deloitte** and the **World Bank**.
 
 ## What I write about
 
