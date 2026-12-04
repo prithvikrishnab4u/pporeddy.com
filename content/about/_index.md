@@ -3,6 +3,9 @@ title: "About"
 description: "Prithvi Poreddy leads Identity and Access Management at Triumph Financial and writes about identity architecture, IGA and non-human identity."
 showToc: false
 draft: false
+cover:
+  image: "/images/bw-logo.jpg"
+  hidden: true
 ---
 
 <div class="about-intro">
