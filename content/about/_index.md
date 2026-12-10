@@ -31,7 +31,7 @@ Hi, I'm **Prithvi**. I've worked in identity and access management for about 14 
 - **IDPro newsletter:** [Machine Identity at Scale: Why Traditional IAM Can't Keep Up](https://idpro.org/machine-identity-at-scale-why-traditional-iam-cant-keep-up/) (January 2026)
 - **IDPro Body of Knowledge:** [Non-Human Identity Management: Designing and Governing Machine Actors](https://bok.idpro.org/article/id/133/) (December 2025)
 
-<p><a href="https://cloudsecurityalliance.org/artifacts/defining-non-human-identity"><img class="no-zoom" src="https://images.credly.com/images/8c31c852-28c1-4a5d-bad2-31ad4aa076d3/blob" alt="CSA Research Lead Author 2026" width="140" height="140"></a></p>
+<p><a href="https://cloudsecurityalliance.org/artifacts/defining-non-human-identity"><img class="no-zoom" src="https://images.credly.com/images/8c31c852-28c1-4a5d-bad2-31ad4aa076d3/blob" alt="CSA Research Lead Author 2026" width="120" height="120"></a> <a href="https://idpro.org/"><img class="no-zoom" src="https://images.credly.com/images/25604dcf-64b2-402a-91af-ab686bbf0351/IDPro_BoK_Badges_R5__Member.png" alt="IDPro Member" width="120" height="120"></a> <a href="https://bok.idpro.org/article/id/133/"><img class="no-zoom" src="https://images.credly.com/images/ffa071d0-23ae-4cf5-9615-36a0d5c9e108/IDPro_BoK_Badges_R5__Published_BoK_Author.png" alt="IDPro Published BoK Author" width="120" height="120"></a></p>
 
 ## What I do now
 
