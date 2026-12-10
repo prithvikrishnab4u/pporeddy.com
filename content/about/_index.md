@@ -27,6 +27,7 @@ Hi, I'm **Prithvi**. I've worked in identity and access management for about 14 
 
 ## Elsewhere
 
+- **IDPro:** Member of the Editorial Board
 - **Cloud Security Alliance:** Lead author, [Defining Non-Human Identity](https://cloudsecurityalliance.org/artifacts/defining-non-human-identity) (July 2026). Contributor to the working groups on MCP security and identity
 - **IDPro newsletter:** [Machine Identity at Scale: Why Traditional IAM Can't Keep Up](https://idpro.org/machine-identity-at-scale-why-traditional-iam-cant-keep-up/) (January 2026)
 - **IDPro Body of Knowledge:** [Non-Human Identity Management: Designing and Governing Machine Actors](https://bok.idpro.org/article/id/133/) (December 2025)
